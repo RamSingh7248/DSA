@@ -128,6 +128,7 @@ My LeetCode Solutions in Java
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/RamSingh7248/DSA/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/RamSingh7248/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RamSingh7248/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0084-largest-rectangle-in-histogram](https://github.com/RamSingh7248/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RamSingh7248/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -277,6 +278,7 @@ My LeetCode Solutions in Java
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/RamSingh7248/DSA/tree/master/0015-3sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RamSingh7248/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/RamSingh7248/DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RamSingh7248/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -367,6 +369,7 @@ My LeetCode Solutions in Java
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/RamSingh7248/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RamSingh7248/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RamSingh7248/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0160-intersection-of-two-linked-lists](https://github.com/RamSingh7248/DSA/tree/master/0160-intersection-of-two-linked-lists) |
