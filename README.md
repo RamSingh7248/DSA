@@ -96,6 +96,7 @@ My LeetCode Solutions in Java
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/RamSingh7248/DSA/tree/master/0011-container-with-most-water) |
 | [0678-valid-parenthesis-string](https://github.com/RamSingh7248/DSA/tree/master/0678-valid-parenthesis-string) |
 | [1386-cinema-seat-allocation](https://github.com/RamSingh7248/DSA/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/RamSingh7248/DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -128,6 +129,7 @@ My LeetCode Solutions in Java
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/RamSingh7248/DSA/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/RamSingh7248/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/RamSingh7248/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RamSingh7248/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/RamSingh7248/DSA/tree/master/0075-sort-colors) |
@@ -371,6 +373,7 @@ My LeetCode Solutions in Java
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/RamSingh7248/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/RamSingh7248/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RamSingh7248/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RamSingh7248/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
