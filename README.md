@@ -130,6 +130,7 @@ My LeetCode Solutions in Java
 | [0001-two-sum](https://github.com/RamSingh7248/DSA/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/RamSingh7248/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RamSingh7248/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/RamSingh7248/DSA/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/RamSingh7248/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RamSingh7248/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RamSingh7248/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -279,6 +280,7 @@ My LeetCode Solutions in Java
 |  |
 | ------- |
 | [0015-3sum](https://github.com/RamSingh7248/DSA/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/RamSingh7248/DSA/tree/master/0075-sort-colors) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RamSingh7248/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/RamSingh7248/DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RamSingh7248/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -372,6 +374,7 @@ My LeetCode Solutions in Java
 | [0015-3sum](https://github.com/RamSingh7248/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RamSingh7248/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RamSingh7248/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/RamSingh7248/DSA/tree/master/0075-sort-colors) |
 | [0160-intersection-of-two-linked-lists](https://github.com/RamSingh7248/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RamSingh7248/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/RamSingh7248/DSA/tree/master/0283-move-zeroes) |
@@ -487,4 +490,12 @@ My LeetCode Solutions in Java
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/RamSingh7248/DSA/tree/master/3934-smallest-unique-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/RamSingh7248/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/RamSingh7248/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
